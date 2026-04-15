@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s      # събира метрики на всеки 5 секунди
+
+scrape_configs:
+  - job_name: "fallback_app"
+    static_configs:
+      - targets: ["192.168.1.193:8000"]   # Python апп на хост машината
